@@ -1,0 +1,43 @@
+# --- Secrets & Environment ---
+.env
+.env.*
+!.env.example
+
+# --- Auth & Browser Sessions ---
+session.json
+*.cookies.json
+
+# --- Local Databases, Outreach Data & Reports ---
+recruiters.csv
+email_sent_history.csv
+analytics_report.html
+*.csv
+!sample_*.csv
+
+# --- Candidate Resumes & Generated Temp Files ---
+clients/
+resume/
+scratch/
+*.lock
+debug_*.html
+
+# --- Virtual Environments & Dependencies ---
+venv/
+.venv/
+node_modules/
+mailer/node_modules/
+
+# --- Python Cache & Build Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# --- Logs & OS / Editor Files ---
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
